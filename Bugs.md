@@ -1,4 +1,6 @@
-#General TODO, BUG and FIXME:
+General TODO, BUG and FIXME:
+#
+
 ##TODO:
 •	(1.0) Add a click to continue after winning or losing.
 •	(2.0) Add an easy AI.
@@ -11,7 +13,8 @@
 •	(1.0) Pressing the random to fast the program will complain about the space [2, 5] being already taken.
 •	(2.0) When entering name at high score screen, entering three characters will push the first character out of vision.
 •	(3.0) Have stats remain in the win/loss screen
-#Specific TODO, BUG and FIXME:
+Specific TODO, BUG and FIXME:
+#
 ##TODO:
 •	EndingGameController.vb: (Function) DrawEndOfGame should be modified to have “Click to continue” text below “YOU LOSE!” and “—WINNER –“. 
 •	Add an easy AI with file name: “AIEasyPlayer” and the change GameController.vb: Line 79 to _ai = New AIEasyPlayer(_theGame)
