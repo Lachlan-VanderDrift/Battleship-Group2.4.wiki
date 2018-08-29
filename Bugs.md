@@ -19,7 +19,7 @@ Specific TODO, BUG and FIXME:
 TODO: <br />
 •	EndingGameController.vb: (Function) DrawEndOfGame should be modified to have “Click to continue” text below “YOU LOSE!” and “—WINNER –“. <br />
 •	Add an easy AI with file name: “AIEasyPlayer” and the change GameController.vb: Line 79 to _ai = New AIEasyPlayer(_theGame). <br /> <br />
-BUG: 
+BUG: <br />
 •	DeploymentController.vb: Lines 92-93 suspicious for BUG (1.0) and possibly FIXME (1.0). <br />
 •	DeploymentController.vb: Lines 59-73 needs rearrangement to put priorities buttons over ship placement. Possible fix for BUG (1.1), (1.2) and maybe FIXME (1.0). <br />
 •	HandleController.vb: Line 68 needs to be changed from Direction.LeftRight to Direction.UpDown for bug (1.1). <br />
