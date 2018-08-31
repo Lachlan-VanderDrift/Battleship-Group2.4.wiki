@@ -11,3 +11,9 @@ bool etc
 * Vertically align the curly brackets {}
 * Declare the variables up the top with static and private variables at the very top
 * Use a one worded name for enums
+
+## **Do Not's**
+* Capitalizing variables, constants, etc
+* Underscores are a no
+* Give the enums values (can cause confusion when relying on specific values)
+* Have the word Enum at the end of the name of an enum (Coin NOT CoinEnum)
