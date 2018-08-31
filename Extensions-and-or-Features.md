@@ -1,2 +1,0 @@
-* Highscore Reset
-
