@@ -1,4 +1,4 @@
-**# Project Documentation**
+# **Project Documentation**
 As a general standard across the entire project, documentation has been labelled and allocated to the right areas however, there are spots throughout the project where either documentation was missing or not enough to fully describe what is going on.
 
 **## Classes**
