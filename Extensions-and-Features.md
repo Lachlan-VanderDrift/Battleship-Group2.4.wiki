@@ -1,6 +1,9 @@
 ### Highscore Reset
 Add a feature that resets the current scoreboard. Makes it so all old scores are gone.
 
+### 2 Player
+Add the ability to play against another human player.
+
 ### Ship Reveal
 Once you sink a ship, it displays that ship on the board.
 
